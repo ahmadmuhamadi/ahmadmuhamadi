@@ -1,5 +1,3 @@
-# Hello i am Ahmad 
-
-Software Engineer && Open Source contributer
+Hey I am Ahmad, SWE.
 
 ![Metrics](./github-metrics.svg)
