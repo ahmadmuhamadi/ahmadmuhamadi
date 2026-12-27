@@ -1,3 +1,3 @@
-Hey I am Ahmad, SWE.
+Hey I am Ahmad
 
 ![Metrics](./github-metrics.svg)
